@@ -7,6 +7,8 @@ src/main.tsx            mount, BrowserRouter, AuthProvider
   src/App.tsx           every route, and which are wrapped in ProtectedRoute
     src/components/Layout.tsx    navbar plus the routed page
       src/pages/*.tsx            one file per screen
+        src/hooks/               state a page shares with a component
+        src/format.ts            how dates and file sizes are written
         src/api/client.ts        the only module that calls fetch
         src/api/types.ts         the response and payload shapes the screens read
 ```

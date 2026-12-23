@@ -9,18 +9,10 @@ interface RevealedToken {
 import { Link } from 'react-router-dom';
 import { api, errorMessage } from '../api/client';
 import Modal from '../components/Modal';
+import { formatDateTime } from '../format';
 
 // How long a copied token is left in the clipboard before it is cleared.
 const CLIPBOARD_TTL_MS = 30_000;
-
-function formatDate(value: string | null | undefined): string {
-  if (!value) return '—';
-  try {
-    return new Date(value).toLocaleString();
-  } catch {
-    return value;
-  }
-}
 
 export default function Tokens() {
   const [projects, setProjects] = useState<DocumentSummary[]>([]);
@@ -176,14 +168,14 @@ export default function Tokens() {
                       <td>
                         {token ? (
                           <span className="badge badge-success">
-                            Active · since {formatDate(token.created_at)}
+                            Active · since {formatDateTime(token.created_at)}
                           </span>
                         ) : (
                           <span className="badge badge-muted">No token</span>
                         )}
                       </td>
                       <td className="muted">
-                        {token ? formatDate(token.last_used_at) : '—'}
+                        {token ? formatDateTime(token.last_used_at) : '—'}
                       </td>
                       <td className="row-actions">
                         <button

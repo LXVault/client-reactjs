@@ -2,15 +2,7 @@ import { useEffect, useState } from 'react';
 import type { FormEvent } from 'react';
 import type { OpenRouterKeyStatus } from '../api/types';
 import { api, errorMessage } from '../api/client';
-
-function formatDate(value: string | null | undefined): string {
-  if (!value) return '—';
-  try {
-    return new Date(value).toLocaleString();
-  } catch {
-    return value;
-  }
-}
+import { formatDateTime } from '../format';
 
 // Lets a user store their own OpenRouter API key. The key is encrypted
 // server-side and used whenever *they* run semantic search / add knowledge.
@@ -88,7 +80,7 @@ export default function OpenRouterKeyCard() {
             {status?.configured ? (
               <strong>
                 Configured · ••••{status.last4}{' '}
-                <span className="muted small">(updated {formatDate(status.updatedAt)})</span>
+                <span className="muted small">(updated {formatDateTime(status.updatedAt)})</span>
               </strong>
             ) : (
               <span className="badge badge-warning">Not configured</span>
