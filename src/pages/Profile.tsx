@@ -3,15 +3,7 @@ import type { User } from '../api/types';
 import { api, errorMessage } from '../api/client';
 import { useAuth } from '../context/AuthContext';
 import OpenRouterKeyCard from '../components/OpenRouterKeyCard';
-
-function formatDate(value: string | null | undefined): string {
-  if (!value) return '—';
-  try {
-    return new Date(value).toLocaleString();
-  } catch {
-    return value;
-  }
-}
+import { formatDateTime } from '../format';
 
 export default function Profile() {
   const { user: ctxUser } = useAuth();
@@ -61,11 +53,11 @@ export default function Profile() {
         </div>
         <div className="form-group">
           <span className="label muted">Member since</span>
-          <strong>{formatDate(user?.created_at)}</strong>
+          <strong>{formatDateTime(user?.created_at)}</strong>
         </div>
         <div className="form-group">
           <span className="label muted">Last updated</span>
-          <strong>{formatDate(user?.updated_at)}</strong>
+          <strong>{formatDateTime(user?.updated_at)}</strong>
         </div>
       </div>
 

@@ -4,6 +4,7 @@ import type { DocumentPayload, DocumentSummary } from '../api/types';
 import { Link } from 'react-router-dom';
 import { api, errorMessage } from '../api/client';
 import Modal from '../components/Modal';
+import { formatDate } from '../format';
 
 // Shown when the API returns no documents or is unreachable, so the UI is
 // never empty during development.
@@ -14,15 +15,6 @@ const MOCK_DOCUMENTS: DocumentSummary[] = [
 ];
 
 const ROLE_TONE: Record<string, string> = { owner: 'badge-primary', editor: 'badge-success', viewer: 'badge-muted', admin: 'badge-warning' };
-
-function formatDate(value: string | null | undefined): string {
-  if (!value) return '—';
-  try {
-    return new Date(value).toLocaleDateString();
-  } catch {
-    return value;
-  }
-}
 
 export default function Dashboard() {
   const [documents, setDocuments] = useState<DocumentSummary[]>([]);

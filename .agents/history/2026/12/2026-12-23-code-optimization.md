@@ -34,3 +34,19 @@ A release is proposed to the owner, not planned here, because a version needs th
 * `Tokens.tsx`, `EmbeddingModelCard.tsx` and `Members.tsx` are long but hold one concern each.
 * The production bundle is one chunk over Vite's 500 kB warning. Splitting it by route changes
   how screens load, so it is a proposal rather than part of a refactor.
+
+## Landed
+
+### Task 1: `refactor/project-files`
+
+* `ProjectDetail.tsx` keeps the project itself. The file list, upload and delete are in
+  `src/hooks/useProjectFiles.ts`, and their markup in `src/components/ProjectFilesCard.tsx`.
+  The page calls the hook so that the files still load alongside the project.
+* `src/format.ts` replaces the five date formatters. The `try`/`catch` in each is gone:
+  formatting an invalid `Date` returns `Invalid Date` and never throws.
+* The delete dialog's markup now sits before the members link instead of after it. It is a
+  fixed overlay, so nothing moves on screen.
+
+Verified on 2026-12-23: `npm run build` passes, and 16 snapshots in Chromium against a live
+backend match before and after, as an owner and a viewer, through upload, delete, a failed
+delete and an edit.
