@@ -49,12 +49,13 @@ export function useProjectFiles(projectId: string, { onNotice, onChanged }: Opti
           `Uploaded ${okCount} file${okCount === 1 ? '' : 's'} to the knowledge base.`
         );
       }
+      await load();
+      // After load, which clears the error when it succeeds.
       if (failed.length > 0) {
         setError(
           `Some files were skipped: ${failed.map((f) => `${f.filename} (${f.error})`).join('; ')}`
         );
       }
-      await load();
       await onChanged();
     } catch (err) {
       setError(errorMessage(err, 'Upload failed'));

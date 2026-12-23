@@ -50,3 +50,6 @@ A release is proposed to the owner, not planned here, because a version needs th
 Verified on 2026-12-23: `npm run build` passes, and 16 snapshots in Chromium against a live
 backend match before and after, as an owner and a viewer, through upload, delete, a failed
 delete and an edit.
+
+A separate commit fixes a defect found there: when an upload skipped some files, the message
+naming them was cleared by the list reload that followed, so nobody saw it. It now stays.
