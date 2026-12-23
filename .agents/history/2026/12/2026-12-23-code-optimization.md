@@ -26,7 +26,7 @@ changes. Part of a coordinated change with `server-expressjs` and `mcp`.
 | # | Title | Scope | Branch | PR |
 |---|---|---|---|---|
 | 1 | Separate the project files and share the formatters | `src/format.ts`, `src/hooks/`, `src/components/ProjectFilesCard.tsx`, the screens that use them | `refactor/project-files` | #25 |
-| 2 | Release 1.3.1 | Version, changelog, closing entry | `release/1.3.1` | |
+| 2 | Release 1.3.1 | Version, changelog, closing entry | `release/1.3.1` | #26 |
 
 The owner approved merging and version `1.3.1` on 2026-12-23.
 
