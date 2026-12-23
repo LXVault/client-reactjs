@@ -56,4 +56,4 @@ back with no backfill offered, and the card not overflowing at 390px.
 
 ## Last change
 
-[[2026-12-23-code-optimization]]
+[[2026-12-23-server-axum-references]]

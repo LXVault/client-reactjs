@@ -4,7 +4,7 @@
 
 * Node.js `^20.19.0` or `>=22.12.0`, which is what Vite 8 requires. The build image is
   `node:24-slim`, on the current Active LTS line.
-* The Express backend running locally, if you want real data. Without it every screen
+* The backend running locally, if you want real data. Without it every screen
   reports that the API is unreachable — no screen falls back to sample data on a failure,
   only on a genuinely empty account.
 

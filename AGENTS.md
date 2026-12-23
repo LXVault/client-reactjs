@@ -10,7 +10,7 @@ Knowledge Base (RAG) feature. It is a single page app that signs users in, lists
 manages their knowledge base projects, uploads source files, manages members and per
 project execution tokens, lets a project owner pick its embedding model, and shows usage
 charts. It holds no business logic of its own: every fact it displays comes from the
-Express backend in `LXVault/server-expressjs` through one thin fetch wrapper.
+backend in `LXVault/server-axum` through one thin fetch wrapper.
 
 ## Shared Instruction Set
 

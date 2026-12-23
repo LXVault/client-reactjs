@@ -4,8 +4,8 @@ React and Vite web app for the MCP Server with Knowledge Base (RAG) feature. It 
 person creates a knowledge base project, uploads the files it is built from, decides who
 can see it, and issues the token an AI assistant uses to reach it.
 
-It holds no business logic of its own. Every fact it shows comes from the Express backend
-in [`LXVault/server-expressjs`](https://github.com/LXVault/server-expressjs), and the token
+It holds no business logic of its own. Every fact it shows comes from the backend
+in [`LXVault/server-axum`](https://github.com/LXVault/server-axum), and the token
 issued here is what the MCP server in [`LXVault/mcp`](https://github.com/LXVault/mcp)
 presents.
 

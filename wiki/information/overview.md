@@ -4,8 +4,8 @@
 feature. It is where a person creates a knowledge base project, uploads the files it is
 built from, decides who can see it, and issues the token an AI assistant uses to reach it.
 
-It holds no business logic. Every fact it shows comes from the Express backend in
-[`LXVault/server-expressjs`](https://github.com/LXVault/server-expressjs), and every write
+It holds no business logic. Every fact it shows comes from the backend in
+[`LXVault/server-axum`](https://github.com/LXVault/server-axum), and every write
 goes back through the same API.
 
 ## Screens

@@ -11,7 +11,7 @@ Read this before editing anything in `mcp-rag-client`. Underlying facts live onc
 ## What this is
 
 A React 19 single page app built with Vite, written in strict TypeScript with JSX. It is
-the human facing client for the Express backend in `LXVault/server-expressjs`. Screens and
+the human facing client for the backend in `LXVault/server-axum`. Screens and
 concepts:
 [`../../../wiki/information/overview.md`](../../../wiki/information/overview.md).
 

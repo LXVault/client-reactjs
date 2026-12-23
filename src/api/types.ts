@@ -1,4 +1,4 @@
-// Response and payload shapes for the Express API, as this client reads them.
+// Response and payload shapes for the backend API, as this client reads them.
 // The backend owns these contracts; the types here describe only the fields
 // the screens actually use, and mark as optional anything the client already
 // guards against being absent.

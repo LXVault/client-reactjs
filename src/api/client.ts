@@ -23,7 +23,7 @@ import type {
   UploadResponse,
 } from './types';
 
-// Thin fetch wrapper around the Express API.
+// Thin fetch wrapper around the backend API.
 // VITE_API_URL is just the backend ORIGIN (e.g. https://api.example.com); the
 // client owns the `/api` path, so the env value never needs the suffix and the
 // routing stays a frontend concern. When unset it falls back to a same-origin
