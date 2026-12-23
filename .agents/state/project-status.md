@@ -1,13 +1,17 @@
 ---
-name: memory-state-repository-state
-description: Current known state of the mcp-rag-client frontend after the instruction system setup. Overwritten in place, always current.
+name: Project Status
+description: What is true of this repository right now - capabilities, stack, health and the last change.
+tags: [agents/state]
+updated: 2026-12-23
 ---
 
-# Repository State
+# Project Status
+
+The current state only. What is unfinished is in [[open-work]], what is broken in [[known-issues]].
 
 ## What exists
 
-A working React and Vite single page app, version `1.3.0`, written in strict TypeScript
+A working React and Vite single page app, version `1.3.1`, written in strict TypeScript
 with JSX. `tsc` type checks and Vite compiles; there is no other build step.
 
 * Login and register, with the session held in `AuthContext` and the JWT in `localStorage`.
@@ -50,8 +54,6 @@ Verified in Chromium against a live backend and database: 13 checks covering the
 the pending state, backfill to completion, both models holding vectors at once, switching
 back with no backfill offered, and the card not overflowing at 390px.
 
-## Next obvious step
+## Last change
 
-Nothing outstanding on the embedding model. The page already overflows horizontally at
-phone width because of the navbar and the members table, which predates this work and is
-reported as a finding rather than fixed here.
+[[2026-12-23-code-optimization]]

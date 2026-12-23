@@ -25,7 +25,9 @@ concepts:
 | `src/api/types.ts` | The response and payload shapes the screens read from the backend. |
 | `src/context/AuthContext.tsx` | The session: login, register, logout, and hydrating the user from a stored token. Logout ends the local session immediately and revokes the token in the background. |
 | `src/pages/` | One file per screen: `Login`, `Register`, `Dashboard`, `ProjectDetail`, `Members`, `Tokens`, `Analysis`, `Profile`. |
-| `src/components/` | Shared pieces: `Layout`, `Navbar`, `Modal`, `ProtectedRoute`, `EmbeddingModelCard`, `OpenRouterKeyCard`. |
+| `src/components/` | Shared pieces: `Layout`, `Navbar`, `Modal`, `ProtectedRoute`, `EmbeddingModelCard`, `OpenRouterKeyCard`, `ProjectFilesCard`. |
+| `src/hooks/` | State a page shares with a component: `useProjectFiles`. |
+| `src/format.ts` | How dates and file sizes are written on every screen. |
 | `src/index.css` | The entire stylesheet. One hand written class vocabulary, no framework. |
 | `vite.config.ts` | Dev and preview servers: the port, the interface they bind to, and the `/api` proxy target. |
 | `nginx.conf`, `Dockerfile` | Production: a static build served by nginx. |
