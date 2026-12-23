@@ -20,7 +20,7 @@ written.
 
 | # | Title | Scope | Branch | PR |
 |---|---|---|---|---|
-| 1 | Backend references | Links, comments and docs | `docs/server-axum` | |
+| 1 | Backend references | Links, comments and docs | `docs/server-axum` | #27 |
 
 The links work once the owner has renamed the repository, so this waits for that. A patch
 release is proposed as `1.3.2` and is not approved yet.
