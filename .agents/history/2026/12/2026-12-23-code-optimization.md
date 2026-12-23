@@ -25,9 +25,10 @@ changes. Part of a coordinated change with `server-expressjs` and `mcp`.
 
 | # | Title | Scope | Branch | PR |
 |---|---|---|---|---|
-| 1 | Separate the project files and share the formatters | `src/format.ts`, `src/hooks/`, `src/components/ProjectFilesCard.tsx`, the screens that use them | `refactor/project-files` | |
+| 1 | Separate the project files and share the formatters | `src/format.ts`, `src/hooks/`, `src/components/ProjectFilesCard.tsx`, the screens that use them | `refactor/project-files` | #25 |
+| 2 | Release 1.3.1 | Version, changelog, closing entry | `release/1.3.1` | |
 
-A release is proposed to the owner, not planned here, because a version needs their approval.
+The owner approved merging and version `1.3.1` on 2026-12-23.
 
 ## Not changing
 
@@ -53,3 +54,7 @@ delete and an edit.
 
 A separate commit fixes a defect found there: when an upload skipped some files, the message
 naming them was cleared by the list reload that followed, so nobody saw it. It now stays.
+
+### Task 2: `release/1.3.1`
+
+Patch release: no interface changed. The changelog is `wiki/logs/1/3/1/CHANGELOG.md`.
